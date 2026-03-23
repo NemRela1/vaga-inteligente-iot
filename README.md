@@ -1,6 +1,6 @@
 # 🅿️ Sensor de Vaga Inteligente — Padrão RioMar Aracaju
 
-Projeto de IoT que replica o sistema de sinalização de vagas do Shopping RioMar (Aracaju/SE). O foco é precisão na detecção e eliminação de falsos positivos (objetos baixos).
+Projeto de IoT que replica o sistema de sinalização de vagas do Shopping RioMar (Aracaju/SE). O foco é precisão na detecção e eliminação de falsos positivos (objetos baixos). A próxima etapa de evolução (V2.0) será a migração para um sistema de monitoramento via IA e Visão Computacional, permitindo que uma única câmera gerencie múltiplas vagas simultaneamente.
 
 ### 🛠️ Hardware
 - 1x Arduino Uno
